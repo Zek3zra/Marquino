@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.tooling/
+.idea/
+build/
+local.properties
+*.iml
+.env
+.env.*
+!.env.example
+key.properties
+*.jks
+*.keystore
+*.p12
+supabase/.temp/
