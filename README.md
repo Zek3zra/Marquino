@@ -16,7 +16,7 @@ The debug APK is `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Connect both registers to Supabase
 
-1. In the dedicated Marquino Supabase project, apply `supabase/migrations/20261218052552_marquino_ledger.sql` once. It creates the private ledger and authenticated sync functions.
+1. The `marquino-pos-dev` project already has `supabase/migrations/20261218054308_marquino_ledger.sql` applied. For a fresh Supabase project, apply this migration once to create the private ledger and authenticated sync functions.
 2. In Supabase Authentication, create or invite each staff account. Add each account’s user UUID to `marquino_private.members` through the SQL Editor. Assign `owner` for catalog, expenses, refunds, and reports, or `cashier` for checkout and purchase slips.
 
    ```sql
